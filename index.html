@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Indian Elections - The Power of Democracy. A futuristic portal exploring India's democratic journey.">
+<title>Indian Elections – The Power of Democracy</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>body{font-family:'Inter',system-ui,sans-serif;}</style>
+</head>
+<body>
+<!-- Loader -->
+<div id="loader"><div class="loader-spinner"></div></div>
+<!-- Scroll Progress -->
+<div id="scrollProgress"></div>
+<!-- Particles -->
+<canvas id="particles"></canvas>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">🇮🇳 Indian Elections</div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#eci">ECI</a></li>
+    <li><a href="#types">Types</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#parties">Parties</a></li>
+    <li><a href="#technology">Technology</a></li>
+    <li><a href="#awareness">Awareness</a></li>
+    <li><a href="#statistics">Statistics</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button class="theme-toggle" id="themeToggle">🌙</button></li>
+  </ul>
+</nav>
+
+<!-- ========== HOME ========== -->
+<section class="page-section" id="home">
+  <div class="hero-content">
+    <h1 class="floating">🏛️ Indian Elections –<br><span class="highlight">The Power of Democracy</span></h1>
+    <p>Celebrating the world's largest democracy where every citizen's voice shapes the future of 1.4 billion people.</p>
+    <button class="glow-btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">🗳️ Vote for Future</button>
+    <div class="stats-grid" style="margin-top:3rem">
+      <div class="glass-card stat-card reveal"><div class="stat-number" data-target="1400">0</div><div class="stat-label">Million+ Citizens</div></div>
+      <div class="glass-card stat-card reveal"><div class="stat-number" data-target="950">0</div><div class="stat-label">Million+ Voters</div></div>
+      <div class="glass-card stat-card reveal"><div class="stat-number" data-target="18">0</div><div class="stat-label">General Elections Held</div></div>
+      <div class="glass-card stat-card reveal"><div class="stat-number" data-target="543">0</div><div class="stat-label">Lok Sabha Seats</div></div>
+    </div>
+    <!-- Countdown -->
+    <div class="reveal" style="margin-top:2.5rem">
+      <h3 style="text-align:center;margin-bottom:0.5rem;color:rgba(240,240,240,0.6);font-size:0.95rem;">⏱️ Countdown to Next General Election (2029)</h3>
+      <div class="countdown" id="electionCountdown">
+        <div class="countdown-item"><span class="cd-num" id="cdDays">0</span><span class="cd-label">Days</span></div>
+        <div class="countdown-item"><span class="cd-num" id="cdHours">0</span><span class="cd-label">Hours</span></div>
+        <div class="countdown-item"><span class="cd-num" id="cdMins">0</span><span class="cd-label">Minutes</span></div>
+        <div class="countdown-item"><span class="cd-num" id="cdSecs">0</span><span class="cd-label">Seconds</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="page-section" id="about">
+  <div class="section-header reveal"><h2>About Indian Elections</h2><p>Understanding the pillars of the world's largest democratic exercise</p></div>
+  <div class="cards-grid">
+    <div class="glass-card reveal floating" style="animation-delay:0.2s"><div class="card-icon">🗽</div><h3>Universal Adult Franchise</h3><p>Every Indian citizen aged 18 and above has the right to vote, regardless of caste, religion, gender, or economic status. This principle ensures equal representation for all.</p></div>
+    <div class="glass-card reveal floating" style="animation-delay:0.4s"><div class="card-icon">🔒</div><h3>Secret Ballot</h3><p>Voters cast their ballots in secrecy, protecting them from intimidation and ensuring genuine expression of choice. This is fundamental to free elections.</p></div>
+    <div class="glass-card reveal floating" style="animation-delay:0.6s"><div class="card-icon">⚖️</div><h3>Free & Fair Elections</h3><p>The Election Commission ensures every election is conducted without bias, with strict adherence to electoral laws and the Model Code of Conduct.</p></div>
+  </div>
+  <!-- Timeline -->
+  <div class="section-header reveal" style="margin-top:3rem"><h2>Election Timeline</h2></div>
+  <div class="timeline reveal">
+    <div class="timeline-item"><h4>1951-52 — First General Election</h4><p>India's first democratic election with 173 million eligible voters. Indian National Congress won 364 seats.</p></div>
+    <div class="timeline-item"><h4>1962 — Third General Election</h4><p>Held amidst the Sino-Indian War. Voter turnout reached 55.42%.</p></div>
+    <div class="timeline-item"><h4>1977 — Post-Emergency Election</h4><p>First non-Congress government came to power. Janata Party won a historic mandate.</p></div>
+    <div class="timeline-item"><h4>1991 — Economic Reforms Era</h4><p>Elections that led to liberalization of the Indian economy under PM Narasimha Rao.</p></div>
+    <div class="timeline-item"><h4>2004 — EVM Nationwide</h4><p>Electronic Voting Machines used across all constituencies for the first time.</p></div>
+    <div class="timeline-item"><h4>2014 — Largest Election Ever</h4><p>814 million eligible voters, 66.4% turnout. Social media played a major role.</p></div>
+    <div class="timeline-item"><h4>2024 — 18th Lok Sabha</h4><p>Over 960 million eligible voters participated in the world's largest democratic exercise.</p></div>
+  </div>
+</section>
+
+<!-- ========== ECI ========== -->
+<section class="page-section" id="eci">
+  <div class="section-header reveal"><h2>Election Commission of India</h2><p>The constitutional authority ensuring free and fair elections</p></div>
+  <div class="cards-grid">
+    <div class="glass-card reveal"><div class="card-icon">🏛️</div><h3>About ECI</h3><p>Established on 25th January 1950, the Election Commission of India is an autonomous constitutional body responsible for administering election processes at all levels.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">👤</div><h3>Chief Election Commissioner</h3><p>The CEC heads the commission and is appointed by the President. The commission can have up to two additional Election Commissioners.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">📋</div><h3>Model Code of Conduct</h3><p>A set of guidelines for political parties and candidates during elections to ensure fair play and prevent misuse of government machinery.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">📊</div><h3>Voter Registration</h3><p>ECI maintains and updates electoral rolls, issues voter ID cards (EPIC), and ensures every eligible citizen is registered to vote.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🔍</div><h3>Election Monitoring</h3><p>Deploys observers, enforces spending limits, monitors media coverage, and uses technology to ensure transparency in the electoral process.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">📜</div><h3>Key Responsibilities</h3>
+      <ul><li>Delimitation of constituencies</li><li>Preparation of electoral rolls</li><li>Notification of election schedules</li><li>Monitoring of election campaigns</li><li>Conducting polls and counting</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TYPES ========== -->
+<section class="page-section" id="types">
+  <div class="section-header reveal"><h2>Types of Elections</h2><p>India's multi-layered democratic system</p></div>
+  <div class="cards-grid">
+    <div class="glass-card reveal"><div class="card-icon">🏠</div><h3>Lok Sabha Elections</h3><p><strong>Purpose:</strong> Elect members to the lower house of Parliament</p><p><strong>Seats:</strong> 543 constituencies</p><p><strong>Eligibility:</strong> Citizens aged 18+</p><p><strong>Term:</strong> 5 years</p><p><strong>Process:</strong> Direct election by citizens through EVMs</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🏢</div><h3>Rajya Sabha Elections</h3><p><strong>Purpose:</strong> Elect members to the upper house (Council of States)</p><p><strong>Seats:</strong> 245 members</p><p><strong>Eligibility:</strong> Elected by state legislators</p><p><strong>Term:</strong> 6 years (1/3 retire every 2 years)</p><p><strong>Process:</strong> Indirect election through single transferable vote</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🗺️</div><h3>State Assembly Elections</h3><p><strong>Purpose:</strong> Elect members to state legislative assemblies</p><p><strong>Eligibility:</strong> Citizens aged 18+ in the state</p><p><strong>Term:</strong> 5 years</p><p><strong>Process:</strong> Direct election in assembly constituencies</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🎖️</div><h3>Presidential Elections</h3><p><strong>Purpose:</strong> Elect the President of India</p><p><strong>Eligibility:</strong> Electoral college of MPs and MLAs</p><p><strong>Term:</strong> 5 years</p><p><strong>Process:</strong> Indirect election with proportional representation</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🌾</div><h3>Panchayat Elections</h3><p><strong>Purpose:</strong> Elect local rural government representatives</p><p><strong>Levels:</strong> Village, Block, District</p><p><strong>Term:</strong> 5 years</p><p><strong>Process:</strong> Direct election by local citizens</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🏙️</div><h3>Municipal Elections</h3><p><strong>Purpose:</strong> Elect urban local body representatives</p><p><strong>Types:</strong> Municipal Corporation, Municipality, Nagar Panchayat</p><p><strong>Term:</strong> 5 years</p><p><strong>Process:</strong> Direct election by urban voters</p></div>
+  </div>
+</section>
+
+<!-- ========== PROCESS ========== -->
+<section class="page-section" id="process">
+  <div class="section-header reveal"><h2>Voting Process</h2><p>Your step-by-step guide to casting your vote</p></div>
+  <div class="steps-container">
+    <div class="glass-card step-card reveal"><h3>📝 Voter Registration</h3><p>Register on the National Voters Service Portal or at your local Electoral Registration Office.</p></div>
+    <div class="glass-card step-card reveal"><h3>🪪 Get Voter ID</h3><p>Receive your EPIC (Electoral Photo ID Card) — your identity proof for voting.</p></div>
+    <div class="glass-card step-card reveal"><h3>📍 Polling Booth</h3><p>Locate your assigned polling station using the Voter Helpline App or ECI website.</p></div>
+    <div class="glass-card step-card reveal"><h3>🗳️ EVM Voting</h3><p>Press the button next to your chosen candidate on the Electronic Voting Machine.</p></div>
+    <div class="glass-card step-card reveal"><h3>🖨️ VVPAT Check</h3><p>Verify your vote on the VVPAT slip displayed for 7 seconds after you vote.</p></div>
+    <div class="glass-card step-card reveal"><h3>✅ Ink Mark</h3><p>Get the indelible ink mark on your left index finger — the badge of a responsible voter.</p></div>
+    <div class="glass-card step-card reveal"><h3>📊 Result Day</h3><p>Votes are counted and results declared. The party/coalition with majority forms the government.</p></div>
+  </div>
+</section>
+
+<!-- ========== PARTIES ========== -->
+<section class="page-section" id="parties">
+  <div class="section-header reveal"><h2>Political Parties</h2><p>Major national and regional political parties of India</p></div>
+  <div class="search-box reveal"><input type="text" id="partySearch" placeholder="🔍 Search political parties..."></div>
+  <div class="cards-grid" id="partyGrid">
+    <div class="glass-card party-card reveal" data-name="Bharatiya Janata Party BJP"><div class="party-symbol">🪷</div><div class="party-info"><h3>Bharatiya Janata Party</h3><p>One of India's two major political parties, emphasizing cultural nationalism and economic development.</p><div class="party-meta"><span>Est. 1980</span><span>Right-wing</span><span>National Party</span></div></div></div>
+    <div class="glass-card party-card reveal" data-name="Indian National Congress INC"><div class="party-symbol">✋</div><div class="party-info"><h3>Indian National Congress</h3><p>India's oldest political party with deep roots in the independence movement. Advocates secular democracy.</p><div class="party-meta"><span>Est. 1885</span><span>Center-left</span><span>National Party</span></div></div></div>
+    <div class="glass-card party-card reveal" data-name="Aam Aadmi Party AAP"><div class="party-symbol">🧹</div><div class="party-info"><h3>Aam Aadmi Party</h3><p>Founded on anti-corruption principles, focusing on governance reform, education, and healthcare.</p><div class="party-meta"><span>Est. 2012</span><span>Center</span><span>National Party</span></div></div></div>
+    <div class="glass-card party-card reveal" data-name="Bahujan Samaj Party BSP"><div class="party-symbol">🐘</div><div class="party-info"><h3>Bahujan Samaj Party</h3><p>Champions the rights of Dalits, OBCs, and marginalized communities. Focuses on social justice.</p><div class="party-meta"><span>Est. 1984</span><span>Center-left</span><span>National Party</span></div></div></div>
+    <div class="glass-card party-card reveal" data-name="Communist Party CPI CPM"><div class="party-symbol">🌾</div><div class="party-info"><h3>Communist Party of India (Marxist)</h3><p>Left-wing party advocating workers' rights, land reform, and social welfare programs.</p><div class="party-meta"><span>Est. 1964</span><span>Left-wing</span><span>National Party</span></div></div></div>
+    <div class="glass-card party-card reveal" data-name="Trinamool Congress TMC"><div class="party-symbol">🌸</div><div class="party-info"><h3>All India Trinamool Congress</h3><p>Regional powerhouse in West Bengal, focusing on federalism and inclusive development.</p><div class="party-meta"><span>Est. 1998</span><span>Center-left</span><span>State Party</span></div></div></div>
+  </div>
+</section>
+
+<!-- ========== TECHNOLOGY ========== -->
+<section class="page-section" id="technology">
+  <div class="section-header reveal"><h2>Election Technology</h2><p>Innovations powering India's electoral process</p></div>
+  <div class="cards-grid">
+    <div class="glass-card reveal"><div class="card-icon">🖥️</div><h3>Electronic Voting Machines</h3><p>Indigenously developed EVMs with ballot units and control units ensure tamper-proof, efficient voting. Used nationwide since 2004.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🖨️</div><h3>VVPAT System</h3><p>Voter Verifiable Paper Audit Trail provides a printed slip for voters to verify their choice, adding transparency to electronic voting.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">📱</div><h3>Digital Voter Awareness</h3><p>SVEEP (Systematic Voters' Education and Electoral Participation) uses digital platforms, social media, and apps for voter education.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🔐</div><h3>Cybersecurity</h3><p>Multi-layered security protocols, encrypted data transmission, and air-gapped EVMs protect the integrity of every vote cast.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🤖</div><h3>AI in Elections</h3><p>Artificial Intelligence helps in monitoring social media for violations, analyzing voter patterns, and detecting fake news during elections.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">🛰️</div><h3>GIS & Mapping</h3><p>Geographic Information Systems help in booth mapping, constituency delimitation, and efficient deployment of election resources.</p></div>
+  </div>
+</section>
+
+<!-- ========== AWARENESS ========== -->
+<section class="page-section" id="awareness">
+  <div class="section-header reveal"><h2>Voter Awareness</h2><p>Empowering citizens for a stronger democracy</p></div>
+  <div class="cards-grid-3" style="margin-bottom:2rem">
+    <div class="glass-card reveal"><div class="card-icon">🗳️</div><h3>Why Vote?</h3><p>Voting is not just a right but a responsibility. Every vote shapes policies affecting education, healthcare, infrastructure, and the nation's future.</p></div>
+    <div class="glass-card reveal"><div class="card-icon">👩‍🎓</div><h3>Youth Participation</h3><p>With over 150 million first-time voters, India's youth hold the power to transform democracy. Register, engage, and vote!</p></div>
+    <div class="glass-card reveal"><div class="card-icon">👩</div><h3>Women Empowerment</h3><p>Women voter turnout has risen dramatically, reaching near parity with men. Women's participation strengthens inclusive governance.</p></div>
+  </div>
+  <!-- Quiz -->
+  <div class="section-header reveal"><h2>🧠 Election Quiz</h2><p>Test your knowledge about Indian elections</p></div>
+  <div class="quiz-container glass-card reveal" id="quizContainer">
+    <div id="quizContent"></div>
+    <div class="quiz-score" id="quizScore"></div>
+    <button class="glow-btn" id="quizRestart" style="display:none;margin-top:1rem" onclick="startQuiz()">🔄 Restart Quiz</button>
+  </div>
+</section>
+
+<!-- ========== STATISTICS ========== -->
+<section class="page-section" id="statistics">
+  <div class="section-header reveal"><h2>Election Statistics</h2><p>Data-driven insights into India's electoral journey</p></div>
+  <div class="cards-grid" style="margin-bottom:2rem">
+    <div class="glass-card reveal">
+      <h3 style="text-align:center;margin-bottom:1rem">Voter Turnout by Election</h3>
+      <div class="bar-chart" id="turnoutChart"></div>
+    </div>
+    <div class="glass-card reveal">
+      <h3 style="text-align:center;margin-bottom:1rem">Gender Participation 2024</h3>
+      <div class="pie-chart-wrap">
+        <div class="pie-chart" id="genderPie" style="background:conic-gradient(var(--saffron) 0% 48%, var(--green) 48% 97%, var(--navy) 97% 100%);"></div>
+        <div class="pie-legend">
+          <div class="legend-item"><div class="legend-color" style="background:var(--saffron)"></div>Male Voters — 48%</div>
+          <div class="legend-item"><div class="legend-color" style="background:var(--green)"></div>Female Voters — 49%</div>
+          <div class="legend-item"><div class="legend-color" style="background:var(--navy)"></div>Others — 3%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="cards-grid">
+    <div class="glass-card reveal" style="text-align:center"><div class="stat-number" data-target="67" style="color:var(--saffron)">0</div><p>Average Turnout % (2024)</p></div>
+    <div class="glass-card reveal" style="text-align:center"><div class="stat-number" data-target="912">0</div><p>Million Registered Voters</p></div>
+    <div class="glass-card reveal" style="text-align:center"><div class="stat-number" data-target="1033">0</div><p>Thousand Polling Stations</p></div>
+    <div class="glass-card reveal" style="text-align:center"><div class="stat-number" data-target="150">0</div><p>Million First-Time Voters</p></div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="page-section" id="contact">
+  <div class="section-header reveal"><h2>Contact & Feedback</h2><p>We'd love to hear from you</p></div>
+  <div class="contact-form glass-card reveal">
+    <form id="contactForm" onsubmit="return handleSubmit(event)">
+      <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" required placeholder="Enter your name"></div>
+      <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" required placeholder="Enter your email"></div>
+      <div class="form-group"><label for="subject">Subject</label>
+        <select id="subject"><option>General Inquiry</option><option>Voter Registration Help</option><option>Feedback</option><option>Report an Issue</option></select>
+      </div>
+      <div class="form-group"><label for="message">Message</label><textarea id="message" rows="4" required placeholder="Your message..."></textarea></div>
+      <button type="submit" class="glow-btn" style="width:100%;justify-content:center">📩 Send Message</button>
+    </form>
+    <div class="form-msg" id="formMsg"></div>
+  </div>
+  <!-- FAQ -->
+  <div class="section-header reveal" style="margin-top:3rem"><h2>Frequently Asked Questions</h2></div>
+  <div style="max-width:700px;margin:0 auto">
+    <div class="faq-item reveal"><button class="faq-question" onclick="toggleFAQ(this)">What is the minimum age to vote in India? <span>+</span></button><div class="faq-answer"><p>The minimum voting age in India is 18 years. Any citizen who has attained 18 years of age on the qualifying date can register as a voter.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-question" onclick="toggleFAQ(this)">How do I register as a voter? <span>+</span></button><div class="faq-answer"><p>You can register online at the National Voters Service Portal (nvsp.in) by filling Form 6, or visit your nearest Electoral Registration Office.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-question" onclick="toggleFAQ(this)">What is NOTA? <span>+</span></button><div class="faq-answer"><p>NOTA (None of the Above) is an option on the EVM allowing voters to reject all candidates. It was introduced in 2013 by the Supreme Court.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-question" onclick="toggleFAQ(this)">Can NRIs vote in Indian elections? <span>+</span></button><div class="faq-answer"><p>Yes, NRIs can register as overseas voters and vote in person at their constituency's polling booth. Postal ballot facility is being introduced.</p></div></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-quote reveal">"Democracy is not just the right to vote, it is the right to live in dignity." — Naomi Klein</div>
+  <div class="footer-grid">
+    <div><h4>🇮🇳 Indian Elections</h4><p>A futuristic portal dedicated to educating citizens about the world's largest democratic exercise. Every vote counts. Every voice matters.</p></div>
+    <div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About Elections</a></li><li><a href="#process">Voting Process</a></li><li><a href="#awareness">Voter Awareness</a></li><li><a href="#statistics">Statistics</a></li></ul></div>
+    <div><h4>Resources</h4><ul><li><a href="https://eci.gov.in" target="_blank">Election Commission</a></li><li><a href="https://nvsp.in" target="_blank">Voter Registration</a></li><li><a href="#awareness">Take the Quiz</a></li><li><a href="#contact">Contact Us</a></li></ul></div>
+    <div><h4>Stay Connected</h4><p>📧 info@indianelections.in</p><p>📞 1800-111-950 (Voter Helpline)</p><p style="margin-top:0.5rem">🧡🤍💚 Jai Hind!</p></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Indian Elections Portal | Every Vote Matters 🗳️ | Made with ❤️ for Democracy</p></div>
+</footer>
+
+<!-- Chatbot Widget -->
+<div id="chatbotWidget">
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <span>🤖 Election Assistant</span>
+      <button class="chatbot-close" onclick="toggleChatbot()">✕</button>
+    </div>
+    <iframe src="https://www.chatbase.co/chatbot-iframe/J4e_5BT_CMFP3OuJCOc6j" width="100%" style="height:100%;border:none;flex:1" frameborder="0" allow="microphone"></iframe>
+  </div>
+  <button class="chatbot-toggle" id="chatbotToggle" onclick="toggleChatbot()">💬</button>
+</div>
+
+<!-- Back to Top -->
+<button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
